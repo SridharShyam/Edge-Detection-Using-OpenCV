@@ -1,4 +1,4 @@
-# edge-detection-opencv
+# Edge Detection Using OpenCV
 
 ## Aim
 
@@ -16,7 +16,7 @@ To perform edge detection using Sobel, Laplacian, and Canny edge detectors.
 
 ---
 
-## ⚙️ Algorithm
+## Algorithm
 
 ### Step 1
 
